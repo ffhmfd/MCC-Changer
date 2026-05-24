@@ -1,0 +1,6 @@
+id=mcc_changer
+name=MCC Changer
+version=v1.0
+versionCode=1
+author=扶摇
+description=修改SIM卡运营商国家码(MCC/MNC)，开机自动生效，支持 KsuWebUI 可视化管理。
